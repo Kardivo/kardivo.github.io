@@ -9,6 +9,7 @@ A responsive static website built with semantic HTML, shared CSS, and vanilla Ja
 ├── index.html
 ├── contact.html
 ├── privacy-policy.html
+├── delete-account.html
 ├── terms-and-conditions.html
 ├── assets/
 │   └── images/
