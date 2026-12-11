@@ -1079,26 +1079,6 @@ p {
   cursor: pointer;
 }
 
-.form-status {
-  min-height: 0;
-  margin: -4px 0 0;
-  color: var(--color-primary-hover);
-  font-size: 13px;
-  line-height: 1.5;
-}
-
-.form-status:not(:empty) {
-  min-height: 42px;
-  padding: 10px 12px;
-  border-radius: 10px;
-  background: var(--color-primary-soft);
-}
-
-.form-status.is-error {
-  background: #fff0ef;
-  color: #983b37;
-}
-
 .contact-sidebar {
   display: grid;
   gap: 16px;
